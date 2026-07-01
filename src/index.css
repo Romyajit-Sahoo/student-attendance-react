@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.attendance-box {
+    width: 900px;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+.summary {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.present-box,
+.absent-box,
+.total-box {
+    width: 200px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.present-box {
+    background: #d1fae5;
+}
+
+.absent-box {
+    background: #fee2e2;
+}
+
+.total-box {
+    background: lightblue;
+}
+
+.present-box h2 {
+    color: green;
+}
+
+.absent-box h2 {
+    color: red;
+}
+
+.total-box h3 {
+    color: blue;
+}
+
+.present-box p,
+.absent-box p,
+.total-box {
+    margin-top: 10px;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.student-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.student-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 15px;
+}
+
+.student-card2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 15px;
+}
+
+.student-info h2 {
+    margin-bottom: 8px;
+}
+
+.student-info p {
+    color: green;
+    font-weight: bold;
+}
+
+.student-info2 h2 {
+    margin-bottom: 8px;
+
+}
+
+.student-info2 p {
+    color: red;
+    font-weight: bold;
+
+}
+
+.student-card button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: crimson;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.student-card2 button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: green;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.student-card button:hover {
+    background: darkred;
+}
+
+.student-card2 button:hover {
+    background: darkgreen;
+}
